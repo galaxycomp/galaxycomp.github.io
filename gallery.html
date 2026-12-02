@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Galaxy Infotech | AICSM Computer Learning Center</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-icon"><i class="fas fa-globe-americas"></i></div>
+                <div class="logo-text">
+                    <h2>Galaxy Infotech</h2>
+                    <span>AICSM Authorized Center</span>
+                </div>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+                <li><a href="courses.html"><i class="fas fa-graduation-cap"></i> Courses</a></li>
+                <li><a href="gallery.html" class="active"><i class="fas fa-images"></i> Gallery</a></li>
+                <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+            <div class="nav-toggle" id="navToggle">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-bg"></div>
+        <div class="container">
+            <h1>Photo <span class="gradient-text">Gallery</span></h1>
+            <p>Glimpses of our Classes, Events & Achievements</p>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> <i class="fas fa-chevron-right"></i> <span>Gallery</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="gallery-filters">
+                <button class="gallery-filter active" data-filter="all">All</button>
+                <button class="gallery-filter" data-filter="classroom">Classroom</button>
+                <button class="gallery-filter" data-filter="lab">Computer Lab</button>
+                <button class="gallery-filter" data-filter="events">Events</button>
+                <button class="gallery-filter" data-filter="certificates">Certificates</button>
+            </div>
+            <div class="gallery-grid" id="galleryGrid">
+                <div class="gallery-item" data-category="classroom">
+                    <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=400&q=80" alt="Classroom Session">
+                    <div class="gallery-overlay">
+                        <h4>Classroom Learning</h4>
+                        <p>Interactive sessions with expert trainers</p>
+                        <button class="view-btn"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="lab">
+                    <img src="https://images.unsplash.com/photo-1606761568499-6d2451b23c66?w=400&q=80" alt="Computer Lab">
+                    <div class="gallery-overlay">
+                        <h4>Modern Computer Lab</h4>
+                        <p>State-of-the-art infrastructure</p>
+                        <button class="view-btn"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="events">
+                    <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=400&q=80" alt="Event">
+                    <div class="gallery-overlay">
+                        <h4>Annual Event</h4>
+                        <p>Celebrating student achievements</p>
+                        <button class="view-btn"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="classroom">
+                    <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=400&q=80" alt="Programming Class">
+                    <div class="gallery-overlay">
+                        <h4>Programming Workshop</h4>
+                        <p>Hands-on coding sessions</p>
+                        <button class="view-btn"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="certificates">
+                    <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=400&q=80" alt="Certificate Distribution">
+                    <div class="gallery-overlay">
+                        <h4>Certificate Ceremony</h4>
+                        <p>AICSM certified achievements</p>
+                        <button class="view-btn"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="lab">
+                    <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400&q=80" alt="Lab Work">
+                    <div class="gallery-overlay">
+                        <h4>Practical Training</h4>
+                        <p>Real-world project work</p>
+                        <button class="view-btn"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="events">
+                    <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=400&q=80" alt="Seminar">
+                    <div class="gallery-overlay">
+                        <h4>Guest Seminar</h4>
+                        <p>Industry expert interaction</p>
+                        <button class="view-btn"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="classroom">
+                    <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=400&q=80" alt="Students Learning">
+                    <div class="gallery-overlay">
+                        <h4>Student Engagement</h4>
+                        <p>Active learning environment</p>
+                        <button class="view-btn"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="certificates">
+                    <img src="https://images.unsplash.com/photo-1627556704302-624286467c65?w=400&q=80" alt="Graduation">
+                    <div class="gallery-overlay">
+                        <h4>Graduation Day</h4>
+                        <p>Celebrating new beginnings</p>
+                        <button class="view-btn"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="lab">
+                    <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?w=400&q=80" alt="Tech Lab">
+                    <div class="gallery-overlay">
+                        <h4>Technology Lab</h4>
+                        <p>Latest hardware & software</p>
+                        <button class="view-btn"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="events">
+                    <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=400&q=80" alt="Workshop">
+                    <div class="gallery-overlay">
+                        <h4>Skill Workshop</h4>
+                        <p>Hands-on skill development</p>
+                        <button class="view-btn"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="classroom">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=400&q=80" alt="Group Study">
+                    <div class="gallery-overlay">
+                        <h4>Collaborative Learning</h4>
+                        <p>Team-based problem solving</p>
+                        <button class="view-btn"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="video-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Watch</span>
+                <h2>Our Center in <span class="gradient-text">Action</span></h2>
+            </div>
+            <div class="video-grid">
+                <div class="video-card">
+                    <div class="video-placeholder">
+                        <i class="fas fa-play-circle"></i>
+                        <h4>Virtual Tour</h4>
+                        <p>Take a tour of our center</p>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-placeholder">
+                        <i class="fas fa-play-circle"></i>
+                        <h4>Student Success Stories</h4>
+                        <p>Hear from our alumni</p>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-placeholder">
+                        <i class="fas fa-play-circle"></i>
+                        <h4>Course Demos</h4>
+                        <p>Sample class recordings</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose"><i class="fas fa-times"></i></button>
+        <img src="" alt="Gallery Image" id="lightboxImg">
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-globe-americas"></i>
+                        <h3>Galaxy Infotech</h3>
+                    </div>
+                    <p>AICSM Authorized Computer Learning Center providing quality computer education since 1999.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-angle-right"></i> Home</a></li>
+                        <li><a href="about.html"><i class="fas fa-angle-right"></i> About Us</a></li>
+                        <li><a href="courses.html"><i class="fas fa-angle-right"></i> Courses</a></li>
+                        <li><a href="gallery.html"><i class="fas fa-angle-right"></i> Gallery</a></li>
+                        <li><a href="contact.html"><i class="fas fa-angle-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Our Courses</h4>
+                    <ul>
+                        <li><a href="courses.html"><i class="fas fa-angle-right"></i> Basic IT</a></li>
+                        <li><a href="courses.html"><i class="fas fa-angle-right"></i> Advanced Excel</a></li>
+                        <li><a href="courses.html"><i class="fas fa-angle-right"></i> Python & Java</a></li>
+                        <li><a href="courses.html"><i class="fas fa-angle-right"></i> SQL & Oracle</a></li>
+                        <li><a href="courses.html"><i class="fas fa-angle-right"></i> Power BI & Domo</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 27/B Vidyasagar Road, Nabagram, Konnagar, Hooghly - 712246</li>
+                        <li><i class="fas fa-phone"></i> 9830792069 / 8100410660</li>
+                        <li><i class="fas fa-envelope"></i> galaxyinfocomp@gmail.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Sat: 9:00 AM - 8:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Galaxy Infotech. All Rights Reserved. | AICSM Authorized Study Center</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="scroll-top" id="scrollTop"><i class="fas fa-arrow-up"></i></button>
+    <script src="js/script.js"></script>
+</body>
+</html>

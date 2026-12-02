@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - Galaxy Infotech | AICSM Computer Courses</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-icon"><i class="fas fa-globe-americas"></i></div>
+                <div class="logo-text">
+                    <h2>Galaxy Infotech</h2>
+                    <span>AICSM Authorized Center</span>
+                </div>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+                <li><a href="courses.html" class="active"><i class="fas fa-graduation-cap"></i> Courses</a></li>
+                <li><a href="gallery.html"><i class="fas fa-images"></i> Gallery</a></li>
+                <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+            <div class="nav-toggle" id="navToggle">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-bg"></div>
+        <div class="container">
+            <h1>Our <span class="gradient-text">Courses</span></h1>
+            <p>Industry-Relevant Programs | Online & Offline Modes Available</p>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> <i class="fas fa-chevron-right"></i> <span>Courses</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Filter -->
+    <section class="course-filter-section">
+        <div class="container">
+            <div class="filter-tabs">
+                <button class="filter-btn active" data-filter="all">All Courses</button>
+                <button class="filter-btn" data-filter="basic">Basic IT</button>
+                <button class="filter-btn" data-filter="office">Office Tools</button>
+                <button class="filter-btn" data-filter="programming">Programming</button>
+                <button class="filter-btn" data-filter="database">Databases</button>
+                <button class="filter-btn" data-filter="analytics">Analytics</button>
+                <button class="filter-btn" data-filter="school">School Boards</button>
+            </div>
+            <div class="mode-toggle">
+                <span class="mode-label">Learning Mode:</span>
+                <button class="mode-btn active" id="offlineBtn"><i class="fas fa-building"></i> Offline</button>
+                <button class="mode-btn" id="onlineBtn"><i class="fas fa-laptop"></i> Online</button>
+                <button class="mode-btn" id="bothBtn"><i class="fas fa-sync-alt"></i> Both</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Grid -->
+    <section class="all-courses">
+        <div class="container">
+            <div class="courses-full-grid" id="coursesGrid">
+                <!-- Basic IT -->
+                <div class="course-full-card" data-category="basic">
+                    <div class="course-card-header">
+                        <div class="course-icon"><i class="fas fa-desktop"></i></div>
+                        <span class="mode-badge offline">Offline</span>
+                        <span class="mode-badge online">Online</span>
+                    </div>
+                    <h3>Basic IT / Computer Fundamentals</h3>
+                    <p>Complete introduction to computers, operating systems, internet, email, typing, and basic software usage. Perfect for absolute beginners and senior citizens.</p>
+                    <div class="course-details">
+                        <div class="detail"><i class="fas fa-clock"></i> Duration: 2 Months</div>
+                        <div class="detail"><i class="fas fa-signal"></i> Level: Beginner</div>
+                        <div class="detail"><i class="fas fa-certificate"></i> AICSM Certified</div>
+                    </div>
+                    <div class="course-topics">
+                        <span>Windows OS</span><span>MS Office Basics</span><span>Internet & Email</span><span>Typing</span><span>File Management</span>
+                    </div>
+                    <a href="contact.html" class="btn btn-outline"><i class="fas fa-arrow-right"></i> Enroll Now</a>
+                </div>
+
+                <!-- Advanced Excel -->
+                <div class="course-full-card" data-category="office">
+                    <div class="course-card-header">
+                        <div class="course-icon"><i class="fas fa-file-excel"></i></div>
+                        <span class="mode-badge offline">Offline</span>
+                        <span class="mode-badge online">Online</span>
+                    </div>
+                    <h3>Advanced Excel & Data Analytics</h3>
+                    <p>Master Excel from basics to expert level - VLOOKUP, INDEX-MATCH, Pivot Tables, VBA Macros, Power Query, and advanced data analysis techniques.</p>
+                    <div class="course-details">
+                        <div class="detail"><i class="fas fa-clock"></i> Duration: 3 Months</div>
+                        <div class="detail"><i class="fas fa-signal"></i> Level: Beginner to Advanced</div>
+                        <div class="detail"><i class="fas fa-certificate"></i> AICSM Certified</div>
+                    </div>
+                    <div class="course-topics">
+                        <span>Formulas & Functions</span><span>Pivot Tables</span><span>VBA Macros</span><span>Power Query</span><span>Charts & Dashboards</span>
+                    </div>
+                    <a href="contact.html" class="btn btn-outline"><i class="fas fa-arrow-right"></i> Enroll Now</a>
+                </div>
+
+                <!-- Advanced Office -->
+                <div class="course-full-card" data-category="office">
+                    <div class="course-card-header">
+                        <div class="course-icon"><i class="fas fa-file-word"></i></div>
+                        <span class="mode-badge offline">Offline</span>
+                        <span class="mode-badge online">Online</span>
+                    </div>
+                    <h3>Advanced MS Office Suite</h3>
+                    <p>Complete mastery of MS Word, PowerPoint, Access, Publisher & Outlook for professional document creation and presentations.</p>
+                    <div class="course-details">
+                        <div class="detail"><i class="fas fa-clock"></i> Duration: 3 Months</div>
+                        <div class="detail"><i class="fas fa-signal"></i> Level: Beginner to Intermediate</div>
+                        <div class="detail"><i class="fas fa-certificate"></i> AICSM Certified</div>
+                    </div>
+                    <div class="course-topics">
+                        <span>Word Advanced</span><span>PowerPoint Pro</span><span>Access Database</span><span>Outlook</span><span>Publisher</span>
+                    </div>
+                    <a href="contact.html" class="btn btn-outline"><i class="fas fa-arrow-right"></i> Enroll Now</a>
+                </div>
+
+                <!-- C Programming -->
+                <div class="course-full-card" data-category="programming">
+                    <div class="course-card-header">
+                        <div class="course-icon"><i class="fas fa-code"></i></div>
+                        <span class="mode-badge offline">Offline</span>
+                        <span class="mode-badge online">Online</span>
+                    </div>
+                    <h3>C Programming Language</h3>
+                    <p>Learn the foundation of programming with C language. Data types, control structures, arrays, pointers, structures, and file handling with real-world projects.</p>
+                    <div class="course-details">
+                        <div class="detail"><i class="fas fa-clock"></i> Duration: 4 Months</div>
+                        <div class="detail"><i class="fas fa-signal"></i> Level: Beginner</div>
+                        <div class="detail"><i class="fas fa-certificate"></i> AICSM Certified</div>
+                    </div>
+                    <div class="course-topics">
+                        <span>Variables & Data Types</span><span>Control Flow</span><span>Arrays & Pointers</span><span>Functions</span><span>File Handling</span>
+                    </div>
+                    <a href="contact.html" class="btn btn-outline"><i class="fas fa-arrow-right"></i> Enroll Now</a>
+                </div>
+
+                <!-- C++ -->
+                <div class="course-full-card" data-category="programming">
+                    <div class="course-card-header">
+                        <div class="course-icon"><i class="fas fa-code"></i></div>
+                        <span class="mode-badge offline">Offline</span>
+                        <span class="mode-badge online">Online</span>
+                    </div>
+                    <h3>C++ Programming (OOP)</h3>
+                    <p>Master Object-Oriented Programming with C++ - classes, objects, inheritance, polymorphism, templates, and STL with industry projects.</p>
+                    <div class="course-details">
+                        <div class="detail"><i class="fas fa-clock"></i> Duration: 5 Months</div>
+                        <div class="detail"><i class="fas fa-signal"></i> Level: Intermediate</div>
+                        <div class="detail"><i class="fas fa-certificate"></i> AICSM Certified</div>
+                    </div>
+                    <div class="course-topics">
+                        <span>OOP Concepts</span><span>Inheritance</span><span>Polymorphism</span><span>Templates</span><span>STL</span>
+                    </div>
+                    <a href="contact.html" class="btn btn-outline"><i class="fas fa-arrow-right"></i> Enroll Now</a>
+                </div>
+
+                <!-- Java -->
+                <div class="course-full-card" data-category="programming">
+                    <div class="course-card-header">
+                        <div class="course-icon"><i class="fab fa-java"></i></div>
+                        <span class="mode-badge offline">Offline</span>
+                        <span class="mode-badge online">Online</span>
+                    </div>
+                    <h3>Java Programming</h3>
+                    <p>Complete Java development - Core Java, Collections, Multithreading, JDBC, Servlets, JSP, and Spring Framework basics with live projects.</p>
+                    <div class="course-details">
+                        <div class="detail"><i class="fas fa-clock"></i> Duration: 6 Months</div>
+                        <div class="detail"><i class="fas fa-signal"></i> Level: Beginner to Advanced</div>
+                        <div class="detail"><i class="fas fa-certificate"></i> AICSM Certified</div>
+                    </div>
+                    <div class="course-topics">
+                        <span>Core Java</span><span>Collections</span><span>Multithreading</span><span>JDBC</span><span>Servlets/JSP</span>
+                    </div>
+                    <a href="contact.html" class="btn btn-outline"><i class="fas fa-arrow-right"></i> Enroll Now</a>
+                </div>
+
+                <!-- Python -->
+                <div class="course-full-card" data-category="programming">
+                    <div class="course-card-header">
+                        <div class="course-icon"><i class="fab fa-python"></i></div>
+                        <span class="mode-badge offline">Offline</span>
+                        <span class="mode-badge online">Online</span>
+                    </div>
+                    <h3>Python Programming</h3>
+                    <p>Master the world's most popular language - Core Python, Data Science, Machine Learning basics, Django web framework, and automation scripts.</p>
+                    <div class="course-details">
+                        <div class="detail"><i class="fas fa-clock"></i> Duration: 6 Months</div>
+                        <div class="detail"><i class="fas fa-signal"></i> Level: Beginner to Advanced</div>
+                        <div class="detail"><i class="fas fa-certificate"></i> AICSM Certified</div>
+                    </div>
+                    <div class="course-topics">
+                        <span>Core Python</span><span>Data Structures</span><span>Django</span><span>NumPy/Pandas</span><span>Automation</span>
+                    </div>
+                    <a href="contact.html" class="btn btn-outline"><i class="fas fa-arrow-right"></i> Enroll Now</a>
+                </div>
+
+                <!-- VB -->
+                <div class="course-full-card" data-category="programming">
+                    <div class="course-card-header">
+                        <div class="course-icon"><i class="fas fa-window-restore"></i></div>
+                        <span class="mode-badge offline">Offline</span>
+                        <span class="mode-badge online">Online</span>
+                    </div>
+                    <h3>Visual Basic (VB)</h3>
+                    <p>Learn Visual Basic for desktop application development, VBA for Excel automation, and rapid application development with event-driven programming.</p>
+                    <div class="course-details">
+                        <div class="detail"><i class="fas fa-clock"></i> Duration: 4 Months</div>
+                        <div class="detail"><i class="fas fa-signal"></i> Level: Beginner to Intermediate</div>
+                        <div class="detail"><i class="fas fa-certificate"></i> AICSM Certified</div>
+                    </div>
+                    <div class="course-topics">
+                        <span>VB.NET Basics</span><span>Windows Forms</span><span>VBA Macros</span><span>Database Integration</span><span>Event Handling</span>
+                    </div>
+                    <a href="contact.html" class="btn btn-outline"><i class="fas fa-arrow-right"></i> Enroll Now</a>
+                </div>
+
+                <!-- HTML/Web -->
+                <div class="course-full-card" data-category="programming">
+                    <div class="course-card-header">
+                        <div class="course-icon"><i class="fab fa-html5"></i></div>
+                        <span class="mode-badge offline">Offline</span>
+                        <span class="mode-badge online">Online</span>
+                    </div>
+                    <h3>HTML, CSS & JavaScript (Web Development)</h3>
+                    <p>Complete front-end web development course covering HTML5, CSS3, JavaScript, Bootstrap, jQuery, and responsive design principles.</p>
+                    <div class="course-details">
+                        <div class="detail"><i class="fas fa-clock"></i> Duration: 5 Months</div>
+                        <div class="detail"><i class="fas fa-signal"></i> Level: Beginner to Advanced</div>
+                        <div class="detail"><i class="fas fa-certificate"></i> AICSM Certified</div>
+                    </div>
+                    <div class="course-topics">
+                        <span>HTML5</span><span>CSS3/Bootstrap</span><span>JavaScript</span><span>Responsive Design</span><span>jQuery</span>
+                    </div>
+                    <a href="contact.html" class="btn btn-outline"><i class="fas fa-arrow-right"></i> Enroll Now</a>
+                </div>
+
+                <!-- SQL -->
+                <div class="course-full-card" data-category="database">
+                    <div class="course-card-header">
+                        <div class="course-icon"><i class="fas fa-database"></i></div>
+                        <span class="mode-badge offline">Offline</span>
+                        <span class="mode-badge online">Online</span>
+                    </div>
+                    <h3>SQL (Structured Query Language)</h3>
+                    <p>Master database querying with SQL - SELECT, JOINs, subqueries, stored procedures, views, and database design principles.</p>
+                    <div class="course-details">
+                        <div class="detail"><i class="fas fa-clock"></i> Duration: 2 Months</div>
+                        <div class="detail"><i class="fas fa-signal"></i> Level: Beginner</div>
+                        <div class="detail"><i class="fas fa-certificate"></i> AICSM Certified</div>
+                    </div>
+                    <div class="course-topics">
+                        <span>DDL/DML</span><span>JOINs</span><span>Subqueries</span><span>Views & Indexes</span><span>Stored Procedures</span>
+                    </div>
+                    <a href="contact.html" class="btn btn-outline"><i class="fas fa-arrow-right"></i> Enroll Now</a>
+                </div>
+
+                <!-- MySQL -->
+                <div class="course-full-card" data-category="database">
+                    <div class="course-card-header">
+                        <div class="course-icon"><i class="fas fa-database"></i></div>
+                        <span class="mode-badge offline">Offline</span>
+                        <span class="mode-badge online">Online</span>
+                    </div>
+                    <h3>MySQL Database Administration</h3>
+                    <p>Complete MySQL course from installation to administration - database design, optimization, backup, security, and performance tuning.</p>
+                    <div class="course-details">
+                        <div class="detail"><i class="fas fa-clock"></i> Duration: 3 Months</div>
+                        <div class="detail"><i class="fas fa-signal"></i> Level: Intermediate</div>
+                        <div class="detail"><i class="fas fa-certificate"></i> AICSM Certified</div>
+                    </div>
+                    <div class="course-topics">
+                        <span>Installation</span><span>DB Design</span><span>Optimization</span><span>Backup/Restore</span><span>Security</span>
+                    </div>
+                    <a href="contact.html" class="btn btn-outline"><i class="fas fa-arrow-right"></i> Enroll Now</a>
+                </div>
+
+                <!-- Oracle -->
+                <div class="course-full-card" data-category="database">
+                    <div class="course-card-header">
+                        <div class="course-icon"><i class="fas fa-database"></i></div>
+                        <span class="mode-badge offline">Offline</span>
+                        <span class="mode-badge online">Online</span>
+                    </div>
+                    <h3>Oracle Database</h3>
+                    <p>Enterprise-level Oracle database management - PL/SQL, triggers, packages, DBA tasks, and Oracle Cloud basics with real-world scenarios.</p>
+                    <div class="course-details">
+                        <div class="detail"><i class="fas fa-clock"></i> Duration: 4 Months</div>
+                        <div class="detail"><i class="fas fa-signal"></i> Level: Intermediate to Advanced</div>
+                        <div class="detail"><i class="fas fa-certificate"></i> AICSM Certified</div>
+                    </div>
+                    <div class="course-topics">
+                        <span>PL/SQL</span><span>Triggers & Packages</span><span>DBA Tasks</span><span>Performance Tuning</span><span>Oracle Cloud</span>
+                    </div>
+                    <a href="contact.html" class="btn btn-outline"><i class="fas fa-arrow-right"></i> Enroll Now</a>
+                </div>
+
+                <!-- Power BI -->
+                <div class="course-full-card" data-category="analytics">
+                    <div class="course-card-header">
+                        <div class="course-icon"><i class="fas fa-chart-pie"></i></div>
+                        <span class="mode-badge offline">Offline</span>
+                        <span class="mode-badge online">Online</span>
+                    </div>
+                    <h3>Power BI & Data Visualization</h3>
+                    <p>Master Microsoft Power BI for business intelligence - data modeling, DAX formulas, interactive dashboards, and publishing reports with online projects.</p>
+                    <div class="course-details">
+                        <div class="detail"><i class="fas fa-clock"></i> Duration: 4 Months</div>
+                        <div class="detail"><i class="fas fa-signal"></i> Level: Intermediate</div>
+                        <div class="detail"><i class="fas fa-certificate"></i> AICSM Certified</div>
+                    </div>
+                    <div class="course-topics">
+                        <span>Power Query</span><span>DAX Formulas</span><span>Data Modeling</span><span>Dashboards</span><span>Online Projects</span>
+                    </div>
+                    <a href="contact.html" class="btn btn-outline"><i class="fas fa-arrow-right"></i> Enroll Now</a>
+                </div>
+
+                <!-- Domo -->
+                <div class="course-full-card" data-category="analytics">
+                    <div class="course-card-header">
+                        <div class="course-icon"><i class="fas fa-chart-line"></i></div>
+                        <span class="mode-badge offline">Offline</span>
+                        <span class="mode-badge online">Online</span>
+                    </div>
+                    <h3>Domo Analytics Platform</h3>
+                    <p>Learn Domo cloud-based BI platform - data connectors, ETL, cards & dashboards, Beast Mode calculations, and collaborative analytics with live projects.</p>
+                    <div class="course-details">
+                        <div class="detail"><i class="fas fa-clock"></i> Duration: 3 Months</div>
+                        <div class="detail"><i class="fas fa-signal"></i> Level: Intermediate</div>
+                        <div class="detail"><i class="fas fa-certificate"></i> AICSM Certified</div>
+                    </div>
+                    <div class="course-topics">
+                        <span>Data Connectors</span><span>ETL</span><span>Cards & Views</span><span>Beast Mode</span><span>Live Projects</span>
+                    </div>
+                    <a href="contact.html" class="btn btn-outline"><i class="fas fa-arrow-right"></i> Enroll Now</a>
+                </div>
+
+                <!-- School Board Classes -->
+                <div class="course-full-card" data-category="school">
+                    <div class="course-card-header">
+                        <div class="course-icon"><i class="fas fa-school"></i></div>
+                        <span class="mode-badge offline">Offline</span>
+                        <span class="mode-badge online">Online</span>
+                    </div>
+                    <h3>School Computer Classes (WB/ICSE/CBSE)</h3>
+                    <p>Dedicated computer science tuition for school students covering West Bengal Board, ICSE, and CBSE syllabus with practical lab sessions and exam preparation.</p>
+                    <div class="course-details">
+                        <div class="detail"><i class="fas fa-clock"></i> Duration: Ongoing (Monthly)</div>
+                        <div class="detail"><i class="fas fa-signal"></i> Level: Classes 5-12</div>
+                        <div class="detail"><i class="fas fa-certificate"></i> Board Aligned</div>
+                    </div>
+                    <div class="course-topics">
+                        <span>WB Board</span><span>ICSE/ISC</span><span>CBSE</span><span>Practical Labs</span><span>Exam Prep</span>
+                    </div>
+                    <a href="contact.html" class="btn btn-outline"><i class="fas fa-arrow-right"></i> Enroll Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Modes Info -->
+    <section class="modes-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Flexible Learning</span>
+                <h2>Online & Offline <span class="gradient-text">Learning Modes</span></h2>
+            </div>
+            <div class="modes-grid">
+                <div class="mode-card">
+                    <div class="mode-icon"><i class="fas fa-building"></i></div>
+                    <h3>Offline (Classroom)</h3>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Hands-on practical lab sessions</li>
+                        <li><i class="fas fa-check"></i> Face-to-face interaction with trainers</li>
+                        <li><i class="fas fa-check"></i> Modern computer lab with latest software</li>
+                        <li><i class="fas fa-check"></i> Doubt clearing sessions</li>
+                        <li><i class="fas fa-check"></i> Group discussions & peer learning</li>
+                    </ul>
+                    <p class="mode-location"><i class="fas fa-map-marker-alt"></i> Visit us at: 27/B Vidyasagar Road, Nabagram, Konnagar</p>
+                </div>
+                <div class="mode-card">
+                    <div class="mode-icon"><i class="fas fa-laptop"></i></div>
+                    <h3>Online (Live Classes)</h3>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Live interactive sessions from home</li>
+                        <li><i class="fas fa-check"></i> Recorded lectures for revision</li>
+                        <li><i class="fas fa-check"></i> Screen sharing & remote guidance</li>
+                        <li><i class="fas fa-check"></i> Online assignments & assessments</li>
+                        <li><i class="fas fa-check"></i> Flexible timing for working professionals</li>
+                    </ul>
+                    <p class="mode-location"><i class="fas fa-globe"></i> Learn from anywhere in India</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-globe-americas"></i>
+                        <h3>Galaxy Infotech</h3>
+                    </div>
+                    <p>AICSM Authorized Computer Learning Center providing quality computer education since 1999.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-angle-right"></i> Home</a></li>
+                        <li><a href="about.html"><i class="fas fa-angle-right"></i> About Us</a></li>
+                        <li><a href="courses.html"><i class="fas fa-angle-right"></i> Courses</a></li>
+                        <li><a href="gallery.html"><i class="fas fa-angle-right"></i> Gallery</a></li>
+                        <li><a href="contact.html"><i class="fas fa-angle-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Our Courses</h4>
+                    <ul>
+                        <li><a href="courses.html"><i class="fas fa-angle-right"></i> Basic IT</a></li>
+                        <li><a href="courses.html"><i class="fas fa-angle-right"></i> Advanced Excel</a></li>
+                        <li><a href="courses.html"><i class="fas fa-angle-right"></i> Python & Java</a></li>
+                        <li><a href="courses.html"><i class="fas fa-angle-right"></i> SQL & Oracle</a></li>
+                        <li><a href="courses.html"><i class="fas fa-angle-right"></i> Power BI & Domo</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 27/B Vidyasagar Road, Nabagram, Konnagar, Hooghly - 712246</li>
+                        <li><i class="fas fa-phone"></i> 9830792069 / 8100410660</li>
+                        <li><i class="fas fa-envelope"></i> galaxyinfocomp@gmail.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Sat: 9:00 AM - 8:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Galaxy Infotech. All Rights Reserved. | AICSM Authorized Study Center</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="scroll-top" id="scrollTop"><i class="fas fa-arrow-up"></i></button>
+    <script src="js/script.js"></script>
+</body>
+</html>

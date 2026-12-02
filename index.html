@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galaxy Infotech - AICSM Authorized Computer Learning Center</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader">
+            <div class="galaxy-loader">
+                <span></span><span></span><span></span><span></span>
+            </div>
+            <h3>Galaxy Infotech</h3>
+        </div>
+    </div>
+
+    <!-- Floating Particles Background -->
+    <div id="particles-js"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-globe-americas"></i>
+                </div>
+                <div class="logo-text">
+                    <h2>Galaxy Infotech</h2>
+                    <span>AICSM Authorized Center</span>
+                </div>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="active"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+                <li><a href="courses.html"><i class="fas fa-graduation-cap"></i> Courses</a></li>
+                <li><a href="gallery.html"><i class="fas fa-images"></i> Gallery</a></li>
+                <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+            <div class="nav-toggle" id="navToggle">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Slider -->
+    <section class="hero-section">
+        <div class="hero-slider" id="heroSlider">
+            <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1920&q=80');">
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <span class="slide-badge"><i class="fas fa-star"></i> AICSM Authorized Since 1999</span>
+                    <h1>Welcome to <span class="gradient-text">Galaxy Infotech</span></h1>
+                    <p>Your Gateway to Digital Excellence & Computer Literacy</p>
+                    <div class="hero-buttons">
+                        <a href="courses.html" class="btn btn-primary"><i class="fas fa-rocket"></i> Explore Courses</a>
+                        <a href="contact.html" class="btn btn-secondary"><i class="fas fa-phone"></i> Enroll Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1531482615713-2afd69097998?w=1920&q=80');">
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <span class="slide-badge"><i class="fas fa-certificate"></i> ISO 29990:2010 Certified</span>
+                    <h1>Master <span class="gradient-text">Programming Languages</span></h1>
+                    <p>C, C++, Java, Python, VB, HTML & More</p>
+                    <div class="hero-buttons">
+                        <a href="courses.html" class="btn btn-primary"><i class="fas fa-code"></i> View Courses</a>
+                        <a href="about.html" class="btn btn-secondary"><i class="fas fa-shield-alt"></i> Our Certifications</a>
+                    </div>
+                </div>
+            </div>
+            <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=1920&q=80');">
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <span class="slide-badge"><i class="fas fa-users"></i> 3251+ Study Centers Across India</span>
+                    <h1>Online & Offline <span class="gradient-text">Learning Modes</span></h1>
+                    <p>Flexible Learning - Learn From Anywhere, Anytime</p>
+                    <div class="hero-buttons">
+                        <a href="courses.html" class="btn btn-primary"><i class="fas fa-laptop"></i> Online Classes</a>
+                        <a href="contact.html" class="btn btn-secondary"><i class="fas fa-map-marker-alt"></i> Visit Center</a>
+                    </div>
+                </div>
+            </div>
+            <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1920&q=80');">
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <span class="slide-badge"><i class="fas fa-book-reader"></i> WB Board | ICSE | CBSE</span>
+                    <h1>Special <span class="gradient-text">School Computer Classes</span></h1>
+                    <p>Expert Computer Education for All School Boards</p>
+                    <div class="hero-buttons">
+                        <a href="courses.html" class="btn btn-primary"><i class="fas fa-school"></i> School Programs</a>
+                        <a href="contact.html" class="btn btn-secondary"><i class="fas fa-calendar-check"></i> Book Demo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="slider-controls">
+            <button class="slider-btn prev" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+            <div class="slider-dots" id="sliderDots"></div>
+            <button class="slider-btn next" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </section>
+
+    <!-- Stats Counter Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-users"></i></div>
+                    <div class="stat-number" data-target="5000">0</div>
+                    <p>Students Trained</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-book"></i></div>
+                    <div class="stat-number" data-target="25">0</div>
+                    <p>Courses Offered</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                    <div class="stat-number" data-target="15">0</div>
+                    <p>Expert Trainers</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-trophy"></i></div>
+                    <div class="stat-number" data-target="98">0</div>
+                    <p>Success Rate %</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Preview Section -->
+    <section class="about-preview">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Why Choose Us</span>
+                <h2>India's Most <span class="gradient-text">Trusted</span> Computer Education Brand</h2>
+                <p>Since 1999, AICSM has been providing quality assurance in Computer Education, Skill Development, and Vocational Training across India.</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="card-icon"><i class="fas fa-award"></i></div>
+                    <h3>ISO 29990:2010 Certified</h3>
+                    <p>An ISO certified organization ensuring highest quality in education and training standards.</p>
+                    <div class="card-glow"></div>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon"><i class="fas fa-handshake"></i></div>
+                    <h3>NSDC Training Partner</h3>
+                    <p>Recognized Training Partner with National Skill Development Corporation (TP070068).</p>
+                    <div class="card-glow"></div>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon"><i class="fas fa-landmark"></i></div>
+                    <h3>MHRD Registered</h3>
+                    <p>All courses registered under Ministry of Human Resource Development, Government of India.</p>
+                    <div class="card-glow"></div>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon"><i class="fas fa-certificate"></i></div>
+                    <h3>Government Recognized</h3>
+                    <p>Part of Central and State Government Projects with valid certificates across India.</p>
+                    <div class="card-glow"></div>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon"><i class="fas fa-laptop-house"></i></div>
+                    <h3>Online & Offline</h3>
+                    <p>Flexible learning modes - attend classes online from home or visit our center in person.</p>
+                    <div class="card-glow"></div>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon"><i class="fas fa-user-graduate"></i></div>
+                    <h3>Placement Assistance</h3>
+                    <p>Dedicated placement cell with 44,252+ successful placements across India.</p>
+                    <div class="card-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Courses Preview -->
+    <section class="courses-preview">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Courses</span>
+                <h2>Popular <span class="gradient-text">Programs</span></h2>
+                <p>Industry-relevant courses designed to make you job-ready from day one.</p>
+            </div>
+            <div class="courses-grid">
+                <div class="course-card">
+                    <div class="course-image" style="background-image: url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&q=80');">
+                        <span class="course-badge">Popular</span>
+                    </div>
+                    <div class="course-content">
+                        <h3><i class="fas fa-file-excel"></i> Advanced Excel & Office</h3>
+                        <p>Master Excel formulas, VBA macros, Pivot Tables, Dashboards & complete Office suite.</p>
+                        <div class="course-meta">
+                            <span><i class="fas fa-clock"></i> 3 Months</span>
+                            <span><i class="fas fa-signal"></i> Beginner to Advanced</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-image" style="background-image: url('https://images.unsplash.com/photo-1515879218367-8466d910auj7?w=400&q=80');">
+                        <span class="course-badge">Trending</span>
+                    </div>
+                    <div class="course-content">
+                        <h3><i class="fab fa-python"></i> Python Programming</h3>
+                        <p>Learn Python from basics to advanced - Data Science, Django, Automation & more.</p>
+                        <div class="course-meta">
+                            <span><i class="fas fa-clock"></i> 6 Months</span>
+                            <span><i class="fas fa-signal"></i> All Levels</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-image" style="background-image: url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&q=80');">
+                        <span class="course-badge">New</span>
+                    </div>
+                    <div class="course-content">
+                        <h3><i class="fas fa-chart-bar"></i> Power BI & Data Analytics</h3>
+                        <p>Master Power BI, Domo, data visualization, real-time dashboards with live projects.</p>
+                        <div class="course-meta">
+                            <span><i class="fas fa-clock"></i> 4 Months</span>
+                            <span><i class="fas fa-signal"></i> Intermediate</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="center-btn">
+                <a href="courses.html" class="btn btn-primary btn-lg"><i class="fas fa-th-large"></i> View All Courses</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- School Boards Section -->
+    <section class="school-boards">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">For Students</span>
+                <h2>Special <span class="gradient-text">School Board</span> Computer Classes</h2>
+                <p>Dedicated computer education programs aligned with school board curricula.</p>
+            </div>
+            <div class="boards-grid">
+                <div class="board-card">
+                    <div class="board-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <h3>West Bengal Board</h3>
+                    <p>Computer Application & IT classes for Classes 5-12 as per WB Board syllabus.</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Madhyamik & Higher Secondary</li>
+                        <li><i class="fas fa-check"></i> Practical Lab Sessions</li>
+                        <li><i class="fas fa-check"></i> Exam Preparation</li>
+                    </ul>
+                </div>
+                <div class="board-card">
+                    <div class="board-icon">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <h3>ICSE Board</h3>
+                    <p>Comprehensive computer science classes for ICSE & ISC students with practical approach.</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> ICSE Classes 9-10</li>
+                        <li><i class="fas fa-check"></i> ISC Classes 11-12</li>
+                        <li><i class="fas fa-check"></i> Java Programming</li>
+                    </ul>
+                </div>
+                <div class="board-card">
+                    <div class="board-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3>CBSE Board</h3>
+                    <p>Computer Science & Informatics Practices for CBSE students with hands-on coding.</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Classes 6-12</li>
+                        <li><i class="fas fa-check"></i> Python & SQL</li>
+                        <li><i class="fas fa-check"></i> Project Based Learning</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Testimonials</span>
+                <h2>What Our <span class="gradient-text">Students</span> Say</h2>
+            </div>
+            <div class="testimonial-slider">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p>"Galaxy Infotech transformed my career! The Python course was exceptional and I got placed within 2 months of completion."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar"><i class="fas fa-user"></i></div>
+                            <div>
+                                <h4>Rahul Sharma</h4>
+                                <span>Python Developer at TCS</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p>"The teachers are so supportive. I completed Advanced Excel and Power BI - now working as a Data Analyst. Highly recommended!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar"><i class="fas fa-user"></i></div>
+                            <div>
+                                <h4>Priya Das</h4>
+                                <span>Data Analyst at Wipro</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p>"Best computer institute in Konnagar! My son scored 98 in CBSE Computer Science practicals thanks to Galaxy Infotech."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar"><i class="fas fa-user"></i></div>
+                            <div>
+                                <h4>Sunita Agarwal</h4>
+                                <span>Parent of CBSE Student</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p>"The online classes were so convenient. I could learn SQL and Oracle while working full-time. Excellent faculty and practical approach!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar"><i class="fas fa-user"></i></div>
+                            <div>
+                                <h4>Amit Kumar</h4>
+                                <span>Database Administrator</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-controls">
+                    <button class="test-btn" id="testPrev"><i class="fas fa-chevron-left"></i></button>
+                    <button class="test-btn" id="testNext"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Start Your <span class="gradient-text">Digital Journey?</span></h2>
+                <p>Join thousands of successful students. Enroll today and get certified with AICSM - India's most trusted computer education brand.</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary btn-lg"><i class="fas fa-rocket"></i> Enroll Now</a>
+                    <a href="tel:9830792069" class="btn btn-secondary btn-lg"><i class="fas fa-phone"></i> Call: 9830792069</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-globe-americas"></i>
+                        <h3>Galaxy Infotech</h3>
+                    </div>
+                    <p>AICSM Authorized Computer Learning Center providing quality computer education since 1999.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-angle-right"></i> Home</a></li>
+                        <li><a href="about.html"><i class="fas fa-angle-right"></i> About Us</a></li>
+                        <li><a href="courses.html"><i class="fas fa-angle-right"></i> Courses</a></li>
+                        <li><a href="gallery.html"><i class="fas fa-angle-right"></i> Gallery</a></li>
+                        <li><a href="contact.html"><i class="fas fa-angle-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Our Courses</h4>
+                    <ul>
+                        <li><a href="courses.html"><i class="fas fa-angle-right"></i> Basic IT</a></li>
+                        <li><a href="courses.html"><i class="fas fa-angle-right"></i> Advanced Excel</a></li>
+                        <li><a href="courses.html"><i class="fas fa-angle-right"></i> Python & Java</a></li>
+                        <li><a href="courses.html"><i class="fas fa-angle-right"></i> SQL & Oracle</a></li>
+                        <li><a href="courses.html"><i class="fas fa-angle-right"></i> Power BI & Domo</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 27/B Vidyasagar Road, Nabagram, Konnagar, Hooghly - 712246</li>
+                        <li><i class="fas fa-phone"></i> 9830792069 / 8100410660</li>
+                        <li><i class="fas fa-envelope"></i> galaxyinfocomp@gmail.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Sat: 9:00 AM - 8:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Galaxy Infotech. All Rights Reserved. | AICSM Authorized Study Center</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Galaxy Infotech | Get in Touch</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-icon"><i class="fas fa-globe-americas"></i></div>
+                <div class="logo-text">
+                    <h2>Galaxy Infotech</h2>
+                    <span>AICSM Authorized Center</span>
+                </div>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+                <li><a href="courses.html"><i class="fas fa-graduation-cap"></i> Courses</a></li>
+                <li><a href="gallery.html"><i class="fas fa-images"></i> Gallery</a></li>
+                <li><a href="contact.html" class="active"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+            <div class="nav-toggle" id="navToggle">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-bg"></div>
+        <div class="container">
+            <h1>Contact <span class="gradient-text">Us</span></h1>
+            <p>We'd Love to Hear From You | Get in Touch Today</p>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> <i class="fas fa-chevron-right"></i> <span>Contact</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Info -->
+                <div class="contact-info-panel">
+                    <h2>Get In <span class="gradient-text">Touch</span></h2>
+                    <p>Have questions about our courses? Want to enroll? Need career guidance? We're here to help! Reach out to us through any of the following methods.</p>
+                    
+                    <div class="info-cards">
+                        <div class="info-card">
+                            <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="info-content">
+                                <h4>Visit Our Center</h4>
+                                <p>27/B Vidyasagar Road, Nabagram,<br>Konnagar, Hooghly,<br>West Bengal - 712246</p>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+                            <div class="info-content">
+                                <h4>Call Us</h4>
+                                <p><a href="tel:9830792069">9830792069</a><br><a href="tel:8100410660">8100410660</a></p>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="info-content">
+                                <h4>Email Us</h4>
+                                <p><a href="mailto:galaxyinfocomp@gmail.com">galaxyinfocomp@gmail.com</a></p>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-icon"><i class="fas fa-clock"></i></div>
+                            <div class="info-content">
+                                <h4>Working Hours</h4>
+                                <p>Monday - Saturday<br>9:00 AM - 8:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-social">
+                        <h4>Follow Us</h4>
+                        <div class="social-links">
+                            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                            <a href="https://wa.me/919830792069" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-panel">
+                    <div class="form-container">
+                        <h3><i class="fas fa-paper-plane"></i> Send Us a Message</h3>
+                        <p class="form-subtitle">Fill in the form below and we'll get back to you within 24 hours.</p>
+                        
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name"><i class="fas fa-user"></i> Full Name *</label>
+                                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                                    <span class="error-msg" id="nameError"></span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone"><i class="fas fa-phone"></i> Phone Number *</label>
+                                    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+                                    <span class="error-msg" id="phoneError"></span>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email"><i class="fas fa-envelope"></i> Email Address *</label>
+                                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                                    <span class="error-msg" id="emailError"></span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="course"><i class="fas fa-graduation-cap"></i> Interested Course</label>
+                                    <select id="course" name="course">
+                                        <option value="">Select a course</option>
+                                        <option value="Basic IT">Basic IT / Computer Fundamentals</option>
+                                        <option value="Advanced Excel">Advanced Excel</option>
+                                        <option value="Advanced Office">Advanced MS Office</option>
+                                        <option value="C Programming">C Programming</option>
+                                        <option value="C++">C++ Programming</option>
+                                        <option value="Java">Java Programming</option>
+                                        <option value="Python">Python Programming</option>
+                                        <option value="Visual Basic">Visual Basic (VB)</option>
+                                        <option value="HTML/CSS/JS">HTML, CSS & JavaScript</option>
+                                        <option value="SQL">SQL</option>
+                                        <option value="MySQL">MySQL</option>
+                                        <option value="Oracle">Oracle Database</option>
+                                        <option value="Power BI">Power BI</option>
+                                        <option value="Domo">Domo Analytics</option>
+                                        <option value="School Classes">School Board Classes (WB/ICSE/CBSE)</option>
+                                        <option value="Other">Other</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="mode"><i class="fas fa-laptop"></i> Preferred Mode</label>
+                                    <select id="mode" name="mode">
+                                        <option value="">Select mode</option>
+                                        <option value="Offline">Offline (Classroom)</option>
+                                        <option value="Online">Online (Live Classes)</option>
+                                        <option value="Both">Both</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="qualification"><i class="fas fa-book"></i> Current Qualification</label>
+                                    <select id="qualification" name="qualification">
+                                        <option value="">Select qualification</option>
+                                        <option value="School Student">School Student (Class 5-12)</option>
+                                        <option value="12th Pass">12th Pass / Diploma</option>
+                                        <option value="Graduate">Graduate</option>
+                                        <option value="Post Graduate">Post Graduate</option>
+                                        <option value="Working Professional">Working Professional</option>
+                                        <option value="Other">Other</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="message"><i class="fas fa-comment-dots"></i> Your Message *</label>
+                                <textarea id="message" name="message" rows="5" placeholder="Tell us about your learning goals, preferred timing, or any questions..." required></textarea>
+                                <span class="error-msg" id="messageError"></span>
+                            </div>
+                            <div class="form-group checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="newsletter" name="newsletter" checked>
+                                    <span class="checkmark"></span>
+                                    Send me updates about new courses and offers
+                                </label>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-lg btn-full" id="submitBtn">
+                                <i class="fas fa-paper-plane"></i> Send Message
+                            </button>
+                        </form>
+
+                        <!-- Success Message -->
+                        <div class="success-message" id="successMessage">
+                            <i class="fas fa-check-circle"></i>
+                            <h4>Message Sent Successfully!</h4>
+                            <p>Thank you for contacting Galaxy Infotech. We'll get back to you within 24 hours at <strong>galaxyinfocomp@gmail.com</strong>.</p>
+                            <button class="btn btn-outline" onclick="resetForm()">Send Another Message</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Find Us</span>
+                <h2>Our <span class="gradient-text">Location</span></h2>
+            </div>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3682.1!2d88.31!3d22.72!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjLCsDQzJzEyLjAiTiA4OMKwMTgnMzYuMCJF!5e0!3m2!1sen!2sin!4v1234567890" width="100%" height="450" style="border:0; border-radius: 20px;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">FAQ</span>
+                <h2>Frequently Asked <span class="gradient-text">Questions</span></h2>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4><i class="fas fa-question-circle"></i> What is AICSM certification?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>AICSM (All India Computer Saksharta Mission) is an ISO 29990:2010 certified organization that provides quality assurance in Computer Education since 1999. Their certificates are recognized across India and are registered under MHRD.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4><i class="fas fa-question-circle"></i> Do you offer online classes?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! We offer both offline (classroom) and online (live interactive) classes for all courses. Online students can learn from anywhere in India with the same quality of education.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4><i class="fas fa-question-circle"></i> Do you provide placement assistance?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we provide placement assistance to all our students. AICSM has successfully placed over 44,252+ students across India. We conduct mock interviews, resume building, and connect students with partner companies.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4><i class="fas fa-question-circle"></i> What school board computer classes do you offer?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We offer dedicated computer classes for West Bengal Board (Madhyamik & Higher Secondary), ICSE Board (Classes 9-12), and CBSE Board (Classes 6-12) covering their respective computer science/IT syllabi.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4><i class="fas fa-question-circle"></i> What is the fee structure?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Fee varies by course and duration. We offer affordable fees as per AICSM norms to make quality education accessible to all. Contact us at 9830792069 or email galaxyinfocomp@gmail.com for detailed fee information.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-globe-americas"></i>
+                        <h3>Galaxy Infotech</h3>
+                    </div>
+                    <p>AICSM Authorized Computer Learning Center providing quality computer education since 1999.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-angle-right"></i> Home</a></li>
+                        <li><a href="about.html"><i class="fas fa-angle-right"></i> About Us</a></li>
+                        <li><a href="courses.html"><i class="fas fa-angle-right"></i> Courses</a></li>
+                        <li><a href="gallery.html"><i class="fas fa-angle-right"></i> Gallery</a></li>
+                        <li><a href="contact.html"><i class="fas fa-angle-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Our Courses</h4>
+                    <ul>
+                        <li><a href="courses.html"><i class="fas fa-angle-right"></i> Basic IT</a></li>
+                        <li><a href="courses.html"><i class="fas fa-angle-right"></i> Advanced Excel</a></li>
+                        <li><a href="courses.html"><i class="fas fa-angle-right"></i> Python & Java</a></li>
+                        <li><a href="courses.html"><i class="fas fa-angle-right"></i> SQL & Oracle</a></li>
+                        <li><a href="courses.html"><i class="fas fa-angle-right"></i> Power BI & Domo</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 27/B Vidyasagar Road, Nabagram, Konnagar, Hooghly - 712246</li>
+                        <li><i class="fas fa-phone"></i> 9830792069 / 8100410660</li>
+                        <li><i class="fas fa-envelope"></i> galaxyinfocomp@gmail.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Sat: 9:00 AM - 8:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Galaxy Infotech. All Rights Reserved. | AICSM Authorized Study Center</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="scroll-top" id="scrollTop"><i class="fas fa-arrow-up"></i></button>
+    <script src="js/script.js"></script>
+</body>
+</html>
